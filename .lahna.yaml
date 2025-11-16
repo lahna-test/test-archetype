@@ -1,0 +1,6 @@
+kind: Archetype
+version: v1.0
+name: Test Archetype
+description: A test archetype for integration testing
+available_capabilities: []
+resources: []
